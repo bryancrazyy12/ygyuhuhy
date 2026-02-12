@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sistema Inteligente de Monitoramento Urbano com IA</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <header>
+    <h1>Sistema Inteligente de Monitoramento Urbano com IA</h1>
+    <p>Envie imagens georreferenciadas para identificar riscos urbanos automaticamente.</p>
+    <a class="btn-dashboard" href="{{ url_for('dashboard') }}">Ir para Dashboard</a>
+  </header>
+
+  <main class="grid">
+    <section class="card">
+      <h2>Nova denúncia</h2>
+      <form id="form-denuncia">
+        <label>Imagem do problema urbano</label>
+        <input type="file" id="imagem" name="imagem" accept="image/*" required />
+
+        <div class="geo-box">
+          <button type="button" id="btn-geo">Capturar minha geolocalização</button>
+          <p id="geo-status">Geolocalização ainda não capturada.</p>
+        </div>
+
+        <input type="hidden" id="latitude" name="latitude" />
+        <input type="hidden" id="longitude" name="longitude" />
+
+        <button type="submit">Analisar com IA</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Mapa de ocorrências</h2>
+      <div id="map"></div>
+    </section>
+  </main>
+
+  <section class="card resultado" id="resultado" hidden>
+    <h2>Relatório técnico gerado</h2>
+    <pre id="relatorio-texto"></pre>
+  </section>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
