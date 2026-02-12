@@ -11,20 +11,12 @@ L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
   attribution: '&copy; OpenStreetMap contributors'
 }).addTo(map);
 
-function corRisco(nivel) {
-  if (nivel === 'Alto') return 'red';
-  if (nivel === 'Médio') return 'orange';
-  return 'green';
-}
-
 function formatarRelatorio(data) {
-  return [
+  return data.relatorio_descritivo || [
     `Tipo de problema: ${data.tipo_problema}`,
-    `Probabilidade da IA: ${(data.probabilidade_ia * 100).toFixed(2)}%`,
-    `Nível de risco: ${data.nivel_risco}`,
     `Endereço aproximado: ${data.endereco_aproximado}`,
     `Data e hora: ${data.data_hora}`,
-    `Coordenadas: (${data.coordenadas.latitude}, ${data.coordenadas.longitude})`
+    `Coordenadas: (${data.coordenadas.latitude.toFixed(10)}, ${data.coordenadas.longitude.toFixed(10)})`
   ].join('\n');
 }
 
@@ -33,16 +25,19 @@ async function carregarDenunciasNoMapa() {
   const denuncias = await response.json();
 
   denuncias.forEach((d) => {
+    const antifraude = d.analise_antifraude || {};
+    const pontuacao = antifraude.pontuacao || '?';
+    
     const marker = L.circleMarker([d.coordenadas.latitude, d.coordenadas.longitude], {
       radius: 9,
-      color: corRisco(d.nivel_risco),
+      color: pontuacao >= 80 ? 'green' : pontuacao >= 50 ? 'orange' : 'red',
       fillOpacity: 0.8
     }).addTo(map);
 
     marker.bindPopup(`
       <b>${d.tipo_problema}</b><br>
-      Risco: ${d.nivel_risco}<br>
-      Prob.: ${(d.probabilidade_ia * 100).toFixed(1)}%
+      Confiabilidade: ${pontuacao}/100<br>
+      Local: ${d.endereco_aproximado}
     `);
   });
 }
@@ -77,20 +72,33 @@ form.addEventListener('submit', async (event) => {
 
   const data = await response.json();
   if (!response.ok) {
-    alert(data.erro || 'Erro ao processar imagem.');
+    // Tratamento de erro de antifraude
+    let mensagemErro = data.erro || 'Erro ao processar imagem.';
+    if (data.pontuacao_confiabilidade !== undefined) {
+      mensagemErro += `\n\nPontuação de Confiabilidade: ${data.pontuacao_confiabilidade}/100`;
+      mensagemErro += '\n\nDetalhes:\n';
+      for (const [chave, valor] of Object.entries(data.detalhes_antifraude || {})) {
+        mensagemErro += `• ${chave}: ${valor}\n`;
+      }
+    }
+    alert(mensagemErro);
     return;
   }
 
   relatorioBox.hidden = false;
   relatorioTexto.textContent = formatarRelatorio(data);
 
+  const antifraude = data.analise_antifraude || {};
+  const pontuacao = antifraude.pontuacao || 50;
+  const corMarcador = pontuacao >= 80 ? 'green' : pontuacao >= 50 ? 'orange' : 'red';
+
   const marker = L.circleMarker([data.coordenadas.latitude, data.coordenadas.longitude], {
     radius: 10,
-    color: corRisco(data.nivel_risco),
+    color: corMarcador,
     fillOpacity: 0.95
   }).addTo(map);
 
-  marker.bindPopup(`<b>${data.tipo_problema}</b><br>Risco: ${data.nivel_risco}`).openPopup();
+  marker.bindPopup(`<b>${data.tipo_problema}</b><br>Confiabilidade: ${pontuacao}/100`).openPopup();
 });
 
 carregarDenunciasNoMapa();
