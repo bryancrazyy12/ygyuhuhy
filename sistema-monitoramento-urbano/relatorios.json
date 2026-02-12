@@ -1,0 +1,385 @@
+[
+  {
+    "id": "2205aa9bdae8478bb6965e944301c598",
+    "tipo_problema": "Outro",
+    "probabilidade_ia": 0.35,
+    "nivel_risco": "Baixo",
+    "endereco_aproximado": "Alameda dos Sabiás, Jardim Tendá, Porto Feliz, Região Imediata de Sorocaba, Região Metropolitana de Sorocaba, Região Geográfica Intermediária de Sorocaba, São Paulo, 18540-362, Brasil",
+    "data_hora": "2026-02-12T04:06:50",
+    "coordenadas": {
+      "latitude": -23.2057303,
+      "longitude": -47.5177325
+    },
+    "detalhes_modelo": [
+      {
+        "classe_imagenet": "sidewinder",
+        "prob": 0.1083
+      },
+      {
+        "classe_imagenet": "horned_viper",
+        "prob": 0.1033
+      },
+      {
+        "classe_imagenet": "loggerhead",
+        "prob": 0.0884
+      },
+      {
+        "classe_imagenet": "leatherback_turtle",
+        "prob": 0.0841
+      },
+      {
+        "classe_imagenet": "electric_ray",
+        "prob": 0.0632
+      }
+    ],
+    "imagem_arquivo": "af721a6c7d2447ea9ca736b78d907d01.jpg"
+  },
+  {
+    "id": "ec4807eef8e64e33970d12fc6ebe3f87",
+    "tipo_problema": "Outro",
+    "probabilidade_ia": 0.35,
+    "nivel_risco": "Baixo",
+    "endereco_aproximado": "Avenida Armando Salles de Oliveira, Vila Progresso, Jardim Martelli, Porto Feliz, Região Imediata de Sorocaba, Região Metropolitana de Sorocaba, Região Geográfica Intermediária de Sorocaba, São Paulo, 18540-362, Brasil",
+    "data_hora": "2026-02-12T04:17:52",
+    "coordenadas": {
+      "latitude": -23.2021318,
+      "longitude": -47.5270117
+    },
+    "detalhes_modelo": [
+      {
+        "classe_imagenet": "sunglass",
+        "prob": 0.071
+      },
+      {
+        "classe_imagenet": "umbrella",
+        "prob": 0.0672
+      },
+      {
+        "classe_imagenet": "ashcan",
+        "prob": 0.0358
+      },
+      {
+        "classe_imagenet": "shovel",
+        "prob": 0.0285
+      },
+      {
+        "classe_imagenet": "car_mirror",
+        "prob": 0.0277
+      }
+    ],
+    "imagem_arquivo": "96152b85d9274da997f399f471718207.jpg"
+  },
+  {
+    "id": "9103ee0ce9814848aad57e3b5b14485e",
+    "tipo_problema": "Outro",
+    "probabilidade_ia": 0.35,
+    "nivel_risco": "Baixo",
+    "endereco_aproximado": "Avenida Armando Salles de Oliveira, Vila Progresso, Jardim Martelli, Porto Feliz, Região Imediata de Sorocaba, Região Metropolitana de Sorocaba, Região Geográfica Intermediária de Sorocaba, São Paulo, 18540-362, Brasil",
+    "data_hora": "2026-02-12T04:18:42",
+    "coordenadas": {
+      "latitude": -23.2021318,
+      "longitude": -47.5270117
+    },
+    "detalhes_modelo": [
+      {
+        "classe_imagenet": "sunglass",
+        "prob": 0.071
+      },
+      {
+        "classe_imagenet": "umbrella",
+        "prob": 0.0672
+      },
+      {
+        "classe_imagenet": "ashcan",
+        "prob": 0.0358
+      },
+      {
+        "classe_imagenet": "shovel",
+        "prob": 0.0285
+      },
+      {
+        "classe_imagenet": "car_mirror",
+        "prob": 0.0277
+      }
+    ],
+    "imagem_arquivo": "314c3112775143fda858f9f82f5ce2c1.jpg"
+  },
+  {
+    "id": "e4496a0a8d8547bb821ce890b35625ed",
+    "tipo_problema": "Outro",
+    "probabilidade_ia": 0.35,
+    "nivel_risco": "Baixo",
+    "endereco_aproximado": "Avenida Armando Salles de Oliveira, Vila Progresso, Jardim Martelli, Porto Feliz, Região Imediata de Sorocaba, Região Metropolitana de Sorocaba, Região Geográfica Intermediária de Sorocaba, São Paulo, 18540-362, Brasil",
+    "data_hora": "2026-02-12T04:19:17",
+    "coordenadas": {
+      "latitude": -23.2021318,
+      "longitude": -47.5270117
+    },
+    "detalhes_modelo": [
+      {
+        "classe_imagenet": "Band_Aid",
+        "prob": 0.0595
+      },
+      {
+        "classe_imagenet": "ballplayer",
+        "prob": 0.0555
+      },
+      {
+        "classe_imagenet": "bassoon",
+        "prob": 0.0469
+      },
+      {
+        "classe_imagenet": "whistle",
+        "prob": 0.0464
+      },
+      {
+        "classe_imagenet": "jersey",
+        "prob": 0.0365
+      }
+    ],
+    "imagem_arquivo": "ea7bc23955e84fb299a4bd23aa2c01aa.jpg"
+  },
+  {
+    "id": "a9688fb84597480486a0c1e1e82d733d",
+    "tipo_problema": "Outro",
+    "probabilidade_ia": 0.35,
+    "nivel_risco": "Baixo",
+    "endereco_aproximado": "Avenida Armando Salles de Oliveira, Vila Progresso, Jardim Martelli, Porto Feliz, Região Imediata de Sorocaba, Região Metropolitana de Sorocaba, Região Geográfica Intermediária de Sorocaba, São Paulo, 18540-362, Brasil",
+    "data_hora": "2026-02-12T04:19:20",
+    "coordenadas": {
+      "latitude": -23.2021318,
+      "longitude": -47.5270117
+    },
+    "detalhes_modelo": [
+      {
+        "classe_imagenet": "sunglass",
+        "prob": 0.071
+      },
+      {
+        "classe_imagenet": "umbrella",
+        "prob": 0.0672
+      },
+      {
+        "classe_imagenet": "ashcan",
+        "prob": 0.0358
+      },
+      {
+        "classe_imagenet": "shovel",
+        "prob": 0.0285
+      },
+      {
+        "classe_imagenet": "car_mirror",
+        "prob": 0.0277
+      }
+    ],
+    "imagem_arquivo": "ccbb0de4671642ab9a8699f2844f4b51.jpg"
+  },
+  {
+    "id": "631bd2e2a3e1438a80c47f5a4f407292",
+    "tipo_problema": "Outro",
+    "probabilidade_ia": 0.35,
+    "nivel_risco": "Baixo",
+    "endereco_aproximado": "Avenida Armando Salles de Oliveira, Vila Progresso, Jardim Martelli, Porto Feliz, Região Imediata de Sorocaba, Região Metropolitana de Sorocaba, Região Geográfica Intermediária de Sorocaba, São Paulo, 18540-362, Brasil",
+    "data_hora": "2026-02-12T04:19:21",
+    "coordenadas": {
+      "latitude": -23.2021318,
+      "longitude": -47.5270117
+    },
+    "detalhes_modelo": [
+      {
+        "classe_imagenet": "Band_Aid",
+        "prob": 0.0595
+      },
+      {
+        "classe_imagenet": "ballplayer",
+        "prob": 0.0555
+      },
+      {
+        "classe_imagenet": "bassoon",
+        "prob": 0.0469
+      },
+      {
+        "classe_imagenet": "whistle",
+        "prob": 0.0464
+      },
+      {
+        "classe_imagenet": "jersey",
+        "prob": 0.0365
+      }
+    ],
+    "imagem_arquivo": "845af3b79ae641bfb6d9e16dd31e94ed.jpg"
+  },
+  {
+    "id": "b7ef6c7d5470444ca41136ff3f2fdafc",
+    "tipo_problema": "Outro",
+    "probabilidade_ia": 0.4,
+    "nivel_risco": "Baixo",
+    "endereco_aproximado": "Avenida Armando Salles de Oliveira, Vila Progresso, Jardim Martelli, Porto Feliz, Região Imediata de Sorocaba, Região Metropolitana de Sorocaba, Região Geográfica Intermediária de Sorocaba, São Paulo, 18540-362, Brasil",
+    "data_hora": "2026-02-12T04:24:53",
+    "coordenadas": {
+      "latitude": -23.2021318,
+      "longitude": -47.5270117
+    },
+    "detalhes_modelo": [
+      {
+        "classe_imagenet": "sunglass",
+        "prob": 0.071
+      },
+      {
+        "classe_imagenet": "umbrella",
+        "prob": 0.0672
+      },
+      {
+        "classe_imagenet": "ashcan",
+        "prob": 0.0358
+      },
+      {
+        "classe_imagenet": "shovel",
+        "prob": 0.0285
+      },
+      {
+        "classe_imagenet": "car_mirror",
+        "prob": 0.0277
+      }
+    ],
+    "imagem_arquivo": "dc0f7f9546af48e29c72915f74564fc6.jpg",
+    "relatorio_descritivo": "╔════════════════════════════════════════════════════════════════╗\n║       RELATÓRIO TÉCNICO DE MONITORAMENTO URBANO COM IA        ║\n╚════════════════════════════════════════════════════════════════╝\n\n🔍 TIPO DE PROBLEMA IDENTIFICADO:\n   Outro\n   → Situação urbana que requer análise\n\n📍 LOCALIZAÇÃO PRECISA:\n   Latitude:  -23.2021318000°\n   Longitude: -47.5270117000°\n   Endereço:  Avenida Armando Salles de Oliveira, Vila Progresso, Jardim Martelli, Porto Feliz, Região Imediata de Sorocaba, Região Metropolitana de Sorocaba, Região Geográfica Intermediária de Sorocaba, São Paulo, 18540-362, Brasil\n   \n   🗺️  Link do mapa:\n   https://maps.google.com/?q=-23.2021318,-47.5270117\n\n⚠️  ANÁLISE DE RISCO:\n   Nível de Risco:        Baixo\n   Confiança da IA:       BAIXA\n   Probabilidade:         40.00%\n\n📊 ANÁLISE TÉCNICA:\n   Classes mais prováveis detectadas pela IA:\n   1. sunglass: 7.10%\n   2. umbrella: 6.72%\n   3. ashcan: 3.58%\n\n⏰ DATA E HORA:\n   2026-02-12T04:24:53\n\n\n╔════════════════════════════════════════════════════════════════╗\n║              COMUNICAÇÃO FORMAL - PREFEITURA                   ║\n║         MUNICÍPIO DE PORTO FELIZ - SÃO PAULO                   ║\n╚════════════════════════════════════════════════════════════════╝\n\nPrezados Senhores,\n\n   Vimos por meio deste RELATÓRIO TÉCNICO DE MONITORAMENTO URBANO \ncomunicar a identificação de um PROBLEMA URBANO que requer atenção \nda administração municipal.\n\n   PROBLEMA IDENTIFICADO: OUTRO\n   \n   Descrição Detalhada:\n   Situação urbana que requer análise. O incidente foi identificado através \nde análise computacional de imagem com nível de risco BAIXO, \nindicando necessidade de ação remediadora.\n\n   LOCALIZAÇÃO ESPECÍFICA:\n   \n   Endereço: Avenida Armando Salles de Oliveira, Vila Progresso, Jardim Martelli, Porto Feliz, Região Imediata de Sorocaba, Região Metropolitana de Sorocaba, Região Geográfica Intermediária de Sorocaba, São Paulo, 18540-362, Brasil\n   Coordenadas de GPS: -23.2021318000° latitude, -47.5270117000° longitude\n   Mapa de Localização: https://maps.google.com/?q=-23.2021318,-47.5270117\n   \n   DADOS TÉCNICOS:\n   • Probabilidade da IA: 40.00%\n   • Nível de Confiança: BAIXA\n   • Data do Registro: 2026-02-12T04:24:53\n   \n   RECOMENDAÇÕES:\n   \n   Recomenda-se que a Prefeitura Municipal de Porto Feliz proceda \ncom a inspeção local deste endereço no menor prazo possível, a fim \nde assessorar o estado do local e tomar as medidas cabíveis para \nresolução do problema identificado.\n   \n   Para melhor análise técnica, fotografias de alta resolução do \nlocal encontram-se disponíveis no sistema de monitoramento.\n\n   Respeitosamente submetido,\n   Sistema Inteligente de Monitoramento Urbano com IA\n\n════════════════════════════════════════════════════════════════\n\n💡 OBSERVAÇÕES TÉCNICAS:\n   Este relatório foi gerado automaticamente por análise de visão computacional.\n   A localização foi capturada com precisão de até 10 metros.\n   Recomenda-se confirmação local para problemas críticos.\n\n════════════════════════════════════════════════════════════════"
+  },
+  {
+    "id": "030923243c05440d9f38291e8dc9645f",
+    "tipo_problema": "Outro",
+    "endereco_aproximado": "Avenida Armando Salles de Oliveira, Vila Progresso, Jardim Martelli, Porto Feliz, Região Imediata de Sorocaba, Região Metropolitana de Sorocaba, Região Geográfica Intermediária de Sorocaba, São Paulo, 18540-362, Brasil",
+    "data_hora": "2026-02-12T04:42:10",
+    "coordenadas": {
+      "latitude": -23.2021318,
+      "longitude": -47.5270117
+    },
+    "detalhes_modelo": [
+      {
+        "classe_imagenet": "monitor",
+        "prob": 0.1399
+      },
+      {
+        "classe_imagenet": "screen",
+        "prob": 0.1297
+      },
+      {
+        "classe_imagenet": "home_theater",
+        "prob": 0.0928
+      },
+      {
+        "classe_imagenet": "television",
+        "prob": 0.0913
+      },
+      {
+        "classe_imagenet": "desktop_computer",
+        "prob": 0.0749
+      }
+    ],
+    "imagem_arquivo": "fca1536cda2c4129b98535e4b2bfce3c.jpg",
+    "analise_antifraude": {
+      "arquivo": "fca1536cda2c4129b98535e4b2bfce3c.jpg",
+      "timestamp_analise": "2026-02-12T04:42:07.982316",
+      "validacoes": {
+        "exif_presente": true,
+        "data_recente": true,
+        "gps_compativel": false,
+        "sem_edicao": true,
+        "hash_unico": true,
+        "compressao_normal": true,
+        "resolucao_compativel": false,
+        "sem_marca_dagua": false,
+        "busca_reversa": true
+      },
+      "detalhes": {
+        "exif": "Imagem com metadados EXIF válidos",
+        "data": "Imagem capturada há menos de 24 horas",
+        "gps": "Imagem sem coordenadas GPS no EXIF",
+        "distancia_gps_metros": 0.0,
+        "edicao": "Nenhuma evidência de edição detectada",
+        "hash_sha256": "1c08468edb7025c1055a2386c94d428dd1426b180114720a23a3986c0cb7372a",
+        "duplicado": "Imagem é única",
+        "compressao": "Compressão normal: 0.18 bytes/pixel",
+        "ratio_compressao": 0.17528025,
+        "resolucao": "Aspecto incompatível: 0.75",
+        "marca_dagua": "Possível marca d'água ou padrão de logotipo detectado",
+        "busca_reversa": "Busca reversa: Nenhuma correspondência encontrada online"
+      },
+      "pontuacao": 85,
+      "classificacao": "ALTA CONFIABILIDADE ✅",
+      "recomendacao": "✅ ACEITAR - Imagem passou em todas as validações",
+      "aceita": true
+    },
+    "relatorio_descritivo": "╔════════════════════════════════════════════════════════════════╗\n║       RELATÓRIO TÉCNICO DE MONITORAMENTO URBANO COM IA        ║\n╚════════════════════════════════════════════════════════════════╝\n\n🔍 TIPO DE PROBLEMA IDENTIFICADO:\n   Outro\n   → Situação urbana que requer análise\n\n📍 LOCALIZAÇÃO PRECISA:\n   Latitude:  -23.2021318000°\n   Longitude: -47.5270117000°\n   Endereço:  Avenida Armando Salles de Oliveira, Vila Progresso, Jardim Martelli, Porto Feliz, Região Imediata de Sorocaba, Região Metropolitana de Sorocaba, Região Geográfica Intermediária de Sorocaba, São Paulo, 18540-362, Brasil\n   \n   🗺️  Link do mapa:\n   https://maps.google.com/?q=-23.2021318,-47.5270117\n\n🔐 VALIDAÇÃO ANTIFRAUDE:\n   Pontuação de Confiabilidade: 85/100\n   Classificação: ALTA CONFIABILIDADE ✅\n   Status: ✅ ACEITAR - Imagem passou em todas as validações\n\n📊 ANÁLISE TÉCNICA:\n   Classes de problema detectadas:\n   1. monitor: 13.99%\n   2. screen: 12.97%\n   3. home_theater: 9.28%\n\n⏰ DATA E HORA:\n   2026-02-12T04:42:10\n\n\n╔════════════════════════════════════════════════════════════════╗\n║              COMUNICAÇÃO FORMAL - PREFEITURA                   ║\n║         MUNICÍPIO DE PORTO FELIZ - SÃO PAULO                   ║\n╚════════════════════════════════════════════════════════════════╝\n\nPrezados Senhores,\n\n   Vimos por meio deste RELATÓRIO TÉCNICO DE MONITORAMENTO URBANO \ncomunicar a identificação de um PROBLEMA URBANO que requer atenção \nda administração municipal.\n\n   PROBLEMA IDENTIFICADO: OUTRO\n   \n   Descrição Detalhada:\n   Situação urbana que requer análise. O incidente foi identificado através \nde análise computacional de imagem, indicando necessidade de ação \nremediadora.\n\n   LOCALIZAÇÃO ESPECÍFICA:\n   \n   Endereço: Avenida Armando Salles de Oliveira, Vila Progresso, Jardim Martelli, Porto Feliz, Região Imediata de Sorocaba, Região Metropolitana de Sorocaba, Região Geográfica Intermediária de Sorocaba, São Paulo, 18540-362, Brasil\n   Coordenadas de GPS: -23.2021318000° latitude, -47.5270117000° longitude\n   Mapa de Localização: https://maps.google.com/?q=-23.2021318,-47.5270117\n   \n   VALIDAÇÃO DE AUTENTICIDADE:\n   \n   A imagem foi submetida a análise rigorosa de antifraude para \ngarantir autenticidade. Os resultados indicam:\n   \n   • Confiabilidade: 85/100\n   • Classificação: ALTA CONFIABILIDADE ✅\n   • Requisito Cumprido: ✅ ACEITAR - Imagem passou em todas as validações\n   \n   RECOMENDAÇÕES:\n   \n   Recomenda-se que a Prefeitura Municipal de Porto Feliz proceda \ncom a inspeção local deste endereço no menor prazo possível, a fim \nde verificar o estado do local e tomar as medidas cabíveis para \nresolução do problema identificado.\n   \n   Esta denúncia passou por rigoroso processo de validação de \nautenticidade para evitar fraudes e garantir confiabilidade dos \ndados.\n\n   Respeitosamente submetido,\n   Sistema Inteligente de Monitoramento Urbano com IA\n\n════════════════════════════════════════════════════════════════\n\n💡 OBSERVAÇÕES TÉCNICAS:\n   Este relatório foi gerado automaticamente por análise de visão computacional.\n   A localização foi capturada com precisão de até 10 metros.\n   A imagem foi validada contra fraudes e manipulações.\n   Recomenda-se confirmação local para problemas críticos.\n\n════════════════════════════════════════════════════════════════"
+  },
+  {
+    "id": "2becd476988e453b9ee26c7e36f9ee65",
+    "tipo_problema": "Não é problema urbano",
+    "confianca_percentual": 35.0,
+    "nivel_risco": "Baixo",
+    "descricao_automática": "A imagem analisada não corresponde a problema urbano detectável. Para uma denúncia válida, favor enviar imagem clara de problema urbano real (buraco, rachadura, alagamento, lixo, etc).",
+    "endereco_aproximado": "Avenida Armando Salles de Oliveira, Vila Progresso, Jardim Martelli, Porto Feliz, Região Imediata de Sorocaba, Região Metropolitana de Sorocaba, Região Geográfica Intermediária de Sorocaba, São Paulo, 18540-362, Brasil",
+    "data_hora": "2026-02-12T05:25:11",
+    "coordenadas": {
+      "latitude": -23.2021318,
+      "longitude": -47.5270117
+    },
+    "detalhes_modelo": [
+      {
+        "classe_imagenet": "class_712",
+        "prob": 0.0011
+      },
+      {
+        "classe_imagenet": "class_262",
+        "prob": 0.001
+      },
+      {
+        "classe_imagenet": "class_228",
+        "prob": 0.001
+      },
+      {
+        "classe_imagenet": "class_528",
+        "prob": 0.0009
+      },
+      {
+        "classe_imagenet": "class_374",
+        "prob": 0.0009
+      }
+    ],
+    "imagem_arquivo": "7472837a18004a89a793a9f96615f9b2.jpg",
+    "analise_antifraude": {
+      "arquivo": "7472837a18004a89a793a9f96615f9b2.jpg",
+      "timestamp_analise": "2026-02-12T05:25:09.385323",
+      "validacoes": {
+        "exif_presente": true,
+        "data_recente": true,
+        "gps_compativel": false,
+        "sem_edicao": true,
+        "hash_unico": true,
+        "compressao_normal": true,
+        "resolucao_compativel": false,
+        "sem_marca_dagua": false,
+        "busca_reversa": true
+      },
+      "detalhes": {
+        "exif": "Imagem com metadados EXIF válidos",
+        "data": "Imagem capturada há menos de 24 horas",
+        "gps": "Imagem sem coordenadas GPS no EXIF",
+        "distancia_gps_metros": 0.0,
+        "edicao": "Nenhuma evidência de edição detectada",
+        "hash_sha256": "1f503859813edd03feb68d4f74ca750b8f5eabd58f128c981d8630aa044aeb5c",
+        "duplicado": "Imagem é única",
+        "compressao": "Compressão normal: 0.10 bytes/pixel",
+        "ratio_compressao": 0.09794814583333333,
+        "resolucao": "Aspecto incompatível: 0.75",
+        "marca_dagua": "Possível marca d'água ou padrão de logotipo detectado",
+        "busca_reversa": "Busca reversa: Nenhuma correspondência encontrada online"
+      },
+      "pontuacao": 85,
+      "classificacao": "ALTA CONFIABILIDADE ✅",
+      "recomendacao": "✅ ACEITAR - Imagem passou em todas as validações",
+      "aceita": true
+    },
+    "relatorio_descritivo": "╔════════════════════════════════════════════════════════════════╗\n║       RELATÓRIO TÉCNICO DE MONITORAMENTO URBANO COM IA        ║\n╚════════════════════════════════════════════════════════════════╝\n\n🔍 TIPO DE PROBLEMA IDENTIFICADO:\n   Não é problema urbano\n   → Problema urbano detectado\n\n📍 LOCALIZAÇÃO PRECISA:\n   Latitude:  -23.2021318000°\n   Longitude: -47.5270117000°\n   Endereço:  Avenida Armando Salles de Oliveira, Vila Progresso, Jardim Martelli, Porto Feliz, Região Imediata de Sorocaba, Região Metropolitana de Sorocaba, Região Geográfica Intermediária de Sorocaba, São Paulo, 18540-362, Brasil\n   \n   🗺️  Link do mapa:\n   https://maps.google.com/?q=-23.2021318,-47.5270117\n\n🔐 VALIDAÇÃO ANTIFRAUDE:\n   Pontuação de Confiabilidade: 85/100\n   Classificação: ALTA CONFIABILIDADE ✅\n   Status: ✅ ACEITAR - Imagem passou em todas as validações\n\n📊 ANÁLISE TÉCNICA:\n   Classes de problema detectadas:\n   1. class_712: 0.11%\n   2. class_262: 0.10%\n   3. class_228: 0.10%\n\n⏰ DATA E HORA:\n   2026-02-12T05:25:11\n\n\n╔════════════════════════════════════════════════════════════════╗\n║              COMUNICAÇÃO FORMAL - PREFEITURA                   ║\n║         MUNICÍPIO DE PORTO FELIZ - SÃO PAULO                   ║\n╚════════════════════════════════════════════════════════════════╝\n\nPrezados Senhores,\n\n   Vimos por meio deste RELATÓRIO TÉCNICO DE MONITORAMENTO URBANO \ncomunicar a identificação de um PROBLEMA URBANO que requer atenção \nda administração municipal.\n\n   PROBLEMA IDENTIFICADO: NÃO É PROBLEMA URBANO\n   \n   Descrição Detalhada:\n   Problema urbano detectado. O incidente foi identificado através \nde análise computacional de imagem, indicando necessidade de ação \nremediadora.\n\n   LOCALIZAÇÃO ESPECÍFICA:\n   \n   Endereço: Avenida Armando Salles de Oliveira, Vila Progresso, Jardim Martelli, Porto Feliz, Região Imediata de Sorocaba, Região Metropolitana de Sorocaba, Região Geográfica Intermediária de Sorocaba, São Paulo, 18540-362, Brasil\n   Coordenadas de GPS: -23.2021318000° latitude, -47.5270117000° longitude\n   Mapa de Localização: https://maps.google.com/?q=-23.2021318,-47.5270117\n   \n   VALIDAÇÃO DE AUTENTICIDADE:\n   \n   A imagem foi submetida a análise rigorosa de antifraude para \ngarantir autenticidade. Os resultados indicam:\n   \n   • Confiabilidade: 85/100\n   • Classificação: ALTA CONFIABILIDADE ✅\n   • Requisito Cumprido: ✅ ACEITAR - Imagem passou em todas as validações\n   \n   RECOMENDAÇÕES:\n   \n   Recomenda-se que a Prefeitura Municipal de Porto Feliz proceda \ncom a inspeção local deste endereço no menor prazo possível, a fim \nde verificar o estado do local e tomar as medidas cabíveis para \nresolução do problema identificado.\n   \n   Esta denúncia passou por rigoroso processo de validação de \nautenticidade para evitar fraudes e garantir confiabilidade dos \ndados.\n\n   Respeitosamente submetido,\n   Sistema Inteligente de Monitoramento Urbano com IA\n\n════════════════════════════════════════════════════════════════\n\n💡 OBSERVAÇÕES TÉCNICAS:\n   Este relatório foi gerado automaticamente por análise de visão computacional.\n   A localização foi capturada com precisão de até 10 metros.\n   A imagem foi validada contra fraudes e manipulações.\n   Recomenda-se confirmação local para problemas críticos.\n\n════════════════════════════════════════════════════════════════"
+  }
+]

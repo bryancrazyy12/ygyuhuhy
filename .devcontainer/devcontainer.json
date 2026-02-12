@@ -1,0 +1,109 @@
+{
+  "name": "Sistema Inteligente de Monitoramento Urbano",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12-bullseye",
+  
+  // ═══════════════════════════════════════════════════════════════════════════
+  // 🌐 CONFIGURAÇÃO DE PORTAS - PÚBLICAS AUTOMATICAMENTE
+  // ═══════════════════════════════════════════════════════════════════════════
+  
+  // Portas a serem encaminhadas (forwarded) do container para o host
+  "forwardPorts": [5000, 8000],
+  
+  // Configuração detalhada de visibilidade e comportamento das portas
+  "portsAttributes": {
+    // Porta 5000 - Flask (Sistema de Monitoramento Urbano)
+    "5000": {
+      "label": "Flask - Sistema Urbano",
+      "visibility": "public",
+      "onAutoForward": "openBrowser",
+      "requireLocalPort": false
+    },
+    // Porta 8000 - Desenvolvimento/API alternativa
+    "8000": {
+      "label": "Desenvolvimento Alternativo",
+      "visibility": "public",
+      "onAutoForward": "notify",
+      "requireLocalPort": false
+    }
+  },
+  
+  // ═══════════════════════════════════════════════════════════════════════════
+  // 📦 CONFIGURAÇÃO DE DEPENDÊNCIAS
+  // ═══════════════════════════════════════════════════════════════════════════
+  
+  // Instalar Python packages automaticamente
+  "features": {
+    "ghcr.io/devcontainers/features/python:1": {
+      "version": "3.12"
+    },
+    "ghcr.io/devcontainers/features/git:1": {}
+  },
+  
+  // ═══════════════════════════════════════════════════════════════════════════
+  // 🔧 CONFIGURAÇÃO PÓS-CRIAÇÃO
+  // ═══════════════════════════════════════════════════════════════════════════
+  
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  
+  // ═══════════════════════════════════════════════════════════════════════════
+  // 🔑 VARIÁVEIS DE AMBIENTE
+  // ═══════════════════════════════════════════════════════════════════════════
+  
+  "remoteEnv": {
+    "PYTHON_VERSION": "3.12",
+    "FLASK_ENV": "development",
+    "FLASK_DEBUG": "1"
+  },
+  
+  // ═══════════════════════════════════════════════════════════════════════════
+  // 💻 CONFIGURAÇÃO DO EDITOR VS CODE
+  // ═══════════════════════════════════════════════════════════════════════════
+  
+  "customizations": {
+    "vscode": {
+      // Extensões VS Code recomendadas
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "ms-python.debugpy",
+        "ms-vscode.makefile-tools",
+        "GitHub.copilot",
+        "eamodio.gitlens",
+        "charliermarsh.ruff",
+        "mccabe.Pylance",
+        "esbenp.prettier-vscode"
+      ],
+      // Configurações do VS Code
+      "settings": {
+        "python.defaultInterpreterPath": "/usr/local/bin/python",
+        "python.formatting.provider": "black",
+        "python.linting.enabled": true,
+        "python.linting.pylintEnabled": true,
+        "editor.formatOnSave": true,
+        "editor.rulers": [80, 120],
+        "[python]": {
+          "editor.defaultFormatter": "ms-python.python",
+          "editor.formatOnSave": true,
+          "editor.codeActionsOnSave": {
+            "source.organizeImports": true
+          }
+        }
+      }
+    }
+  },
+  
+  // ═══════════════════════════════════════════════════════════════════════════
+  // 🔌 MOUNTS DO SISTEMA DE ARQUIVOS
+  // ═══════════════════════════════════════════════════════════════════════════
+  
+  "mounts": [
+    "source=${localEnv:HOME}${localEnv:USERPROFILE}/.ssh,target=/root/.ssh,readonly"
+  ],
+  
+  // ═══════════════════════════════════════════════════════════════════════════
+  // 🐳 CONTEXTO DE EXECUÇÃO
+  // ═══════════════════════════════════════════════════════════════════════════
+  
+  "remoteUser": "root",
+  "workspaceFolder": "/workspaces/ygyuhuhy"
+}
